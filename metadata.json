@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Political Cartoons",
+  "description": "An AI-powered application that analyzes Korean news articles, generates a satirical political cartoon prompt, and renders it onto the surface of a nano banana.",
+  "requestFramePermissions": []
+}
